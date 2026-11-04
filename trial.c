@@ -1,10 +1,21 @@
-// Q Write a program to find the ASCII Value of a char
+//Printing pattern
+/*
+1
+22
+333
+4444
+55555
+*/
 #include<stdio.h>
 int main(){
-    char ch;
-    printf("Enter the character: ");
-    scanf("%c",&ch);
-    int ASCII_Value=ch;
-    printf("ASCII Value is : %d",ASCII_Value);
+    int n;
+    printf("Enter the number: ");
+    scanf("%d",&n);
+    for (int i=1;i<=n;i++){
+        for(int j=0;j<i;j++){
+            printf("%d",i);
+        }
+        printf("\n");
+    }
     return 0;
 }
