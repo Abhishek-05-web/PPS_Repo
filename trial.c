@@ -1,21 +1,18 @@
-//4. Write a program to check whether a number is palindrome or not
+//4. Write a program to find the sum and count the number of digits.
 #include<stdio.h>
 int main(){
     int num;
     printf("Enter the number: ");
     scanf("%d",&num);
-    int n, reverse_num=0;
+    int count=0, num_sum=0,n;
     n=num;
     while(num!=0){
         int d=num%10;
-        reverse_num=reverse_num*10+d;
+        num_sum+=d;
         num/=10;
+        count+=1;
     }
-    if(n==reverse_num){
-        printf("%d is palindrome",n);
-    }
-    else{
-        printf("%d is not palindrome",n);
-    }
+   printf("Number of digits in %d is %d\n",n,count);
+   printf("Sum of the digitd of number %d is %d",n,num_sum);
     return 0;
 }
