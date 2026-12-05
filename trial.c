@@ -1,28 +1,21 @@
-//3. Checking a number is armstrong or not  
+//4. Write a program to check whether a number is palindrome or not
 #include<stdio.h>
-int CUBE(int d){
-    int cube=1;
-    for (int i=0;i<3;i++){
-        cube*=d;
-    }
-    return cube;
-}
 int main(){
     int num;
     printf("Enter the number: ");
     scanf("%d",&num);
-    int n,num_cube=0;
+    int n, reverse_num=0;
     n=num;
     while(num!=0){
         int d=num%10;
-        num_cube=num_cube+(CUBE(d));
+        reverse_num=reverse_num*10+d;
         num/=10;
     }
-    if(n==num_cube){
-        printf("%d is armstrong",n);
+    if(n==reverse_num){
+        printf("%d is palindrome",n);
     }
     else{
-        printf("%d is not armstrong",n);
+        printf("%d is not palindrome",n);
     }
     return 0;
 }
