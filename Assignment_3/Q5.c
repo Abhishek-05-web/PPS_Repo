@@ -1,4 +1,4 @@
-//4. Write a program to find the sum and count the number of digits.
+//5. Write a program to find the sum and count the number of digits.
 #include<stdio.h>
 int main(){
     int num;

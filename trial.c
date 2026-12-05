@@ -1,18 +1,14 @@
-//4. Write a program to find the sum and count the number of digits.
+//6. Write a program to find the square of the natural number
 #include<stdio.h>
 int main(){
     int num;
     printf("Enter the number: ");
     scanf("%d",&num);
-    int count=0, num_sum=0,n;
-    n=num;
-    while(num!=0){
-        int d=num%10;
-        num_sum+=d;
-        num/=10;
-        count+=1;
+    int n=2,square=1;
+    while(n>0){
+        square*=num;
+        n--;
     }
-   printf("Number of digits in %d is %d\n",n,count);
-   printf("Sum of the digitd of number %d is %d",n,num_sum);
+    printf("The sqaure of %d is %d",num,square);
     return 0;
 }
