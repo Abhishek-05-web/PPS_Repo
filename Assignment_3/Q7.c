@@ -1,16 +1,27 @@
-//6. Write a program to find the square of the natural number
+//7. To insert 5 element in the array and print them in both forward and backward
 #include<stdio.h>
+
 int main(){
-    int arr[]={14,25,1,15,12,3,0};
-    int largest=arr[0], smallest=arr[0];
-    for(int i=0;i<sizeof(arr)/sizeof(int);i++){
-        if(arr[i]<smallest){
-            smallest=arr[i];
-        }
-        if(arr[i]>largest){
-            largest=arr[i];
-        }
+    int arr[5];
+    // int n;
+    // printf("Enter the number of element do you want to add in the array");
+    // scanf("%d",&n);
+    int n=5;
+    for(int i=0;i<n;i++){
+        int elem;
+        printf("Enter %d element: ",i+1);
+        scanf("%d",&elem);
+        arr[i]=elem;
     }
-    printf("Largest is %d\nSmallest is %d",largest,smallest);
+    // forward printing:
+    printf("Forward: \n");
+    for(int i=0;i<n;i++){
+        printf("%d ",arr[i]);
+    }
+    printf("\nBackward: \n");
+    // Backward printing the array
+    for(int i=n-1;i>=0;i--){
+        printf("%d ",arr[i]);
+    }
     return 0;
 }
