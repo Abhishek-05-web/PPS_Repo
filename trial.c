@@ -1,10 +1,24 @@
-// Write a program to print the full name
+// Print the pattern
+//        *
+//      * *
+//    * * *
+//  * * * *
+//* * * * * 
 #include<stdio.h>
-#include<string.h>
 int main(){
-    char name[50];
-    printf("Enter your full name: ");
-    fgets(name, sizeof(name),stdin);
-    puts(name);
+    int n;
+    printf("Enter the number: ");
+    scanf("%d",&n);
+    for(int i=1;i<=n;i++){
+        // spaces
+        for(int j=0;j<n-i;j++){
+            printf(" ");
+        }
+        // star
+        for(int j=0;j<i;j++){
+            printf("*");
+        }
+        printf("\n");
+    }
     return 0;
-}
+} 
